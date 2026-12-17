@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BULLISH 测试网</title>
+<title>BULLISH Testnet</title>
 <style>
 :root{color-scheme:dark;--k:#0a0908;--c:#151310;--l:#3a3122;--t:#f7f1e3;--m:#b5a988;--g:#e3bd6b;--r:#ff8a75;--gm:linear-gradient(180deg,#fff1c4 0%,#e9c46f 38%,#b8842f 62%,#f0cf82 100%)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -41,19 +41,23 @@ nav button{height:56px;border:0;background:transparent;color:var(--m);font-size:
 #ring{position:relative;width:184px;aspect-ratio:1;align-self:center}#ring>svg{position:absolute;inset:0;width:100%}#ring>div{position:absolute;inset:11%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center}#ring div svg{width:30px}
 #toast{position:fixed;left:50%;top:14px;transform:translateX(-50%);width:min(440px,calc(100% - 32px));background:var(--gm);color:#221703;border-radius:8px;padding:13px 16px;font-size:17px;font-weight:700;text-align:center;z-index:9}#toast[hidden]{display:none}
 dialog{border:1px solid var(--l);border-bottom:0;border-radius:16px 16px 0 0;background:var(--c);color:var(--t);width:100%;max-width:480px;margin:auto auto 0;padding:20px}dialog::backdrop{background:rgba(0,0,0,.65)}dialog h2{margin:0 0 12px;font-size:22px}dialog li{margin:7px 0}
+.day{line-height:1.15;text-align:center}#dayb br+b{font-size:14px}#dayb span{font-size:12px}
+#lgs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}#lgs button{min-height:48px;border:1px solid var(--l);border-radius:6px;background:#1f1a12;font-size:17px}#lgs button[aria-pressed=true]{background:var(--gm);color:#221703;font-weight:700;border-color:transparent}#lgs button[aria-pressed=true]::before{content:"✓ "}
+:lang(ja) body{font-family:"Times New Roman",Times,"Hiragino Mincho ProN","Noto Serif JP","Noto Serif CJK JP",serif}:lang(ko) body{font-family:"Times New Roman",Times,"AppleMyungjo","Noto Serif KR","Noto Serif CJK KR",serif}:lang(zh-TW) body{font-family:"Times New Roman",Times,"Songti TC","Noto Serif TC","Noto Serif CJK TC",serif}
 </style>
 </head>
 <body>
 <div id="app">
-<header><div class="lg"><svg viewBox="0 0 100 96" aria-hidden="true"><g><path d="M50 30 L34 31 L40 46 L50 44 Z" fill="#fff0bf"></path><path d="M34 31 L26 37 L35 52 L40 46 Z" fill="#e2b862"></path><path d="M34 31 C18 32 8 24 6 6 C1 22 6 38 26 37 Z" fill="#fff0bf"></path><path d="M26 38 L10 42 L18 50 L31 47 Z" fill="#a8752a"></path><path d="M40 46 L35 52 L41 68 L50 60 L50 44 Z" fill="#e2b862"></path><path d="M35 52 L36 64 L41 68 Z" fill="#a8752a"></path><path d="M41 68 L50 60 L50 80 L42 78 Z" fill="#fff0bf"></path><path d="M41 68 L39 78 L44 88 L50 90 L50 80 L42 78 Z" fill="#a8752a"></path></g><g transform="translate(100 0) scale(-1 1)"><path d="M50 30 L34 31 L40 46 L50 44 Z" fill="#dcae55"></path><path d="M34 31 L26 37 L35 52 L40 46 Z" fill="#b07d2f"></path><path d="M34 31 C18 32 8 24 6 6 C1 22 6 38 26 37 Z" fill="#dcae55"></path><path d="M26 38 L10 42 L18 50 L31 47 Z" fill="#7a5119"></path><path d="M40 46 L35 52 L41 68 L50 60 L50 44 Z" fill="#b07d2f"></path><path d="M35 52 L36 64 L41 68 Z" fill="#7a5119"></path><path d="M41 68 L50 60 L50 80 L42 78 Z" fill="#dcae55"></path><path d="M41 68 L39 78 L44 88 L50 90 L50 80 L42 78 Z" fill="#7a5119"></path></g></svg><span class="gt">BULLISH</span></div><button class="day" id="dayb" type="button"></button></header>
+<header><div class="lg"><svg viewBox="0 0 100 96" aria-hidden="true"><g><path d="M50 30 L34 31 L40 46 L50 44 Z" fill="#fff0bf"></path><path d="M34 31 L26 37 L35 52 L40 46 Z" fill="#e2b862"></path><path d="M34 31 C18 32 8 24 6 6 C1 22 6 38 26 37 Z" fill="#fff0bf"></path><path d="M26 38 L10 42 L18 50 L31 47 Z" fill="#a8752a"></path><path d="M40 46 L35 52 L41 68 L50 60 L50 44 Z" fill="#e2b862"></path><path d="M35 52 L36 64 L41 68 Z" fill="#a8752a"></path><path d="M41 68 L50 60 L50 80 L42 78 Z" fill="#fff0bf"></path><path d="M41 68 L39 78 L44 88 L50 90 L50 80 L42 78 Z" fill="#a8752a"></path></g><g transform="translate(100 0) scale(-1 1)"><path d="M50 30 L34 31 L40 46 L50 44 Z" fill="#dcae55"></path><path d="M34 31 L26 37 L35 52 L40 46 Z" fill="#b07d2f"></path><path d="M34 31 C18 32 8 24 6 6 C1 22 6 38 26 37 Z" fill="#dcae55"></path><path d="M26 38 L10 42 L18 50 L31 47 Z" fill="#7a5119"></path><path d="M40 46 L35 52 L41 68 L50 60 L50 44 Z" fill="#b07d2f"></path><path d="M35 52 L36 64 L41 68 Z" fill="#7a5119"></path><path d="M41 68 L50 60 L50 80 L42 78 Z" fill="#dcae55"></path><path d="M41 68 L39 78 L44 88 L50 90 L50 80 L42 78 Z" fill="#7a5119"></path></g></svg><span class="gt">BULLISH</span></div><div style="display:flex;gap:8px"><button class="day" id="dayb" type="button"></button><button class="day" id="langb" type="button" style="width:44px;padding:0;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12H21M12 3C6.5 8 6.5 16 12 21M12 3C17.5 8 17.5 16 12 21"/></svg></button></div></header>
 <main id="main"><div id="in"></div></main>
-<nav id="nav" aria-label="主菜单"></nav>
+<nav id="nav"></nav>
 </div>
 <div id="toast" role="status" hidden></div>
-<dialog id="dt" aria-labelledby="dth"><h2 id="dth">测试网</h2><div class="m" id="dtd"></div><div class="two" style="margin:14px 0"><button class="btn" type="button" id="f0">领假 USDT</button><button class="btn" type="button" id="f1">领假 VAULT</button></div><button class="btn" type="button" id="run" hidden style="margin-bottom:12px">按每天那一笔</button><button class="btn o" type="button" id="dtx">关闭</button></dialog>
-<dialog id="dr" aria-labelledby="drh"><h2 id="drh">规则</h2><ul style="padding-left:20px;margin:0 0 16px"><li>最少 50U，分 180 天每天自动买，期内不能退</li><li>买、卖和撤 LP 各收 10%，加 LP 不收</li><li>当天的币当天能卖，旧币分 5 天卖完</li><li>一轮最高 200%：现金到 140%，之后自动复投</li><li>到 200%，剩下的币销毁，没用完的钱进销毁池</li><li>币不能提走，只能在这里卖</li><li>200% 是最高，不是保证。没有新人时，后来的人可能亏掉大部分本金</li></ul><button class="btn" type="button" id="drx">知道了</button></dialog>
+<dialog id="dt" aria-labelledby="dth"><h2 id="dth" data-i="net"></h2><div class="m" id="dtd"></div><div class="two" style="margin:14px 0"><button class="btn" type="button" id="f0" data-i="fk" data-x="USDT"></button><button class="btn" type="button" id="f1" data-i="fk" data-x="VAULT"></button></div><button class="btn" type="button" id="run" hidden style="margin-bottom:12px" data-i="run"></button><button class="btn o" type="button" id="dtx" data-i="close"></button></dialog>
+<dialog id="dr" aria-labelledby="drh"><h2 id="drh" data-i="rules"></h2><ul style="padding-left:20px;margin:0 0 16px"><li data-i="q1"></li><li data-i="q2"></li><li data-i="q3"></li><li data-i="q4"></li><li data-i="q5"></li><li data-i="q6"></li><li data-i="q7"></li></ul><button class="btn" type="button" id="drx" data-i="iknow"></button></dialog>
+<dialog id="dg" aria-labelledby="dgh"><h2 id="dgh" data-i="lang"></h2><div id="lgs"></div><button class="btn o" type="button" id="dgx" data-i="close"></button></dialog>
 <script src="ethers.umd.min.js"></script>
 <script src="bullish-config.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
